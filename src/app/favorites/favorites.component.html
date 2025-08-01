@@ -1,0 +1,29 @@
+<app-nav></app-nav>
+
+<h2 class="h2txt">ფავორიტები</h2>
+
+<div class="cards-container">
+  <div *ngIf="favorites.length === 0" class="empty-message">
+    ფავორიტები ცარიელია 😢
+  </div>
+
+  <div *ngFor="let product of favorites" class="product-card">
+    <!-- ❌ Remove button -->
+    <button class="remove-btn" (click)="removeFromFavorites(product.id)">
+      <i>❌</i>
+    </button>
+
+    <div class="image-wrapper">
+      <img [src]="product.thumbnail" alt="{{ product.title }}" />
+    </div>
+
+    <h3>{{ product.title }}</h3>
+
+    <div class="price-row">
+      <span class="price">{{ product.price }} ₾</span>
+      <span *ngIf="product.oldPrice" class="old-price">{{ product.oldPrice }} ₾</span>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>

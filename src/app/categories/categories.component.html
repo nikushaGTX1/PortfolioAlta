@@ -1,0 +1,43 @@
+<app-nav></app-nav>
+
+<h2 class="h2txt">ლეპტოპები</h2>
+
+<div class="cards-container">
+  <div *ngFor="let product of laptops" class="product-card">
+    <div class="card-icons">
+      <button class="icon-btn"><i class="fa fa-retweet"></i></button>
+      
+      <!-- ❤️ Favorite Button -->
+<!-- Inside *ngFor loop -->
+<button
+  class="icon-btn heart-btn"
+  [class.shake]="isShaking[product.id]"
+  (click)="onHeartClick(product.id, product)"
+>
+  <i class="fa"
+     [class.fa-heart]="isFavorite(product.id)"
+     [class.fa-heart-o]="!isFavorite(product.id)">
+  </i>
+</button>
+
+    </div>
+
+    <div class="image-wrapper">
+      <img [src]="product.thumbnail" alt="{{ product.title }}" />
+    </div>
+
+    <h3>{{ product.title }}</h3>
+
+    <div class="price-row">
+      <span class="price">{{ product.price }} ₾</span>
+      <span *ngIf="product.oldPrice" class="old-price">{{ product.oldPrice }} ₾</span>
+    </div>
+
+    <div class="buy-row">
+      <button class="cart-btn"><i class="fa fa-shopping-cart"></i></button>
+      <button class="pbtn" [routerLink]="['/phones', product.id]">ყიდვა</button>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>

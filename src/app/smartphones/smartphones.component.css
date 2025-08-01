@@ -1,0 +1,160 @@
+/* Layout wrapper */
+.product-page {
+  display: flex;
+  gap: 30px;
+  padding: 0 5%;
+}
+
+/* Filters sidebar (optional) */
+.filters {
+  width: 250px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+  display: none; /* You can enable this later */
+}
+
+/* Section title */
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+/* Product grid */
+.products-container {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+/* Product Card */
+.product-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  padding: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Icons top-right */
+.card-icons {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 6px;
+}
+
+.icon-btn {
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Image */
+.image-wrapper {
+  width: 100%;
+  height: 160px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f9f9f9;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Title */
+.title {
+  font-size: 15px;
+  text-align: center;
+  color: #333;
+  margin-bottom: 8px;
+  min-height: 40px;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Price section */
+.prices {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #5a3dbf;
+}
+
+.old-price {
+  font-size: 15px;
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Bottom buy row */
+.buy-row {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-icon {
+  background: none;
+  border: 2px solid #5a3dbf;
+  color: black;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.buy-btn {
+  flex-grow: 1;
+  background: rgb(124,84,220);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.buy-btn:hover {
+  background: #4a2daf;
+}

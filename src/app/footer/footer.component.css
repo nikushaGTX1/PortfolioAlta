@@ -1,0 +1,148 @@
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    /* Example page content placeholder */
+    .page-content {
+      min-height: 60vh;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    .footer {
+      width: 100%;
+      background: #f2eff9; /* light purple-ish */
+      padding: 40px 20px 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding-bottom: 15px;
+    }
+
+    .footer-col h3 {
+      font-size: 16px;
+      color: #5a3dbf;
+      margin: 0 0 10px;
+      position: relative;
+      padding-bottom: 4px;
+      display: inline-block;
+    }
+
+    .footer-col h3:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      border-bottom: 1px dashed #aaa;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+    }
+
+    .footer-col ul li {
+      margin: 6px 0;
+      font-size: 14px;
+    }
+
+    .footer-col ul li a {
+      color: #333;
+      text-decoration: none;
+      transition: color .25s;
+    }
+
+    .footer-col ul li a:hover {
+      color: #5a3dbf;
+    }
+
+    .socials {
+      padding: 0;
+      margin: 0;
+    }
+
+    .socials li {
+      margin: 6px 0;
+      font-size: 14px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(0,0,0,0.1);
+      padding: 15px 0 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #666;
+      max-width: 1180px;
+      margin: 0 auto;
+      gap: 8px;
+    }
+
+    .powered {
+      font-weight: 600;
+      color: #222;
+    }
+
+    /* Floating buttons */
+    .floating-btns {
+      position: fixed;
+      right: 20px;
+      bottom: 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      z-index: 10;
+    }
+
+    .floating-btn {
+      width: 56px;
+      height: 56px;
+      background: #6f4ced;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 12px 28px -4px rgba(111,76,237,0.35);
+      border: none;
+      transition: transform .2s;
+    }
+
+    .floating-btn:hover {
+      transform: scale(1.07);
+    }
+
+    /* small label under icon if needed */
+    .floating-btn .icon {
+      pointer-events: none;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 900px) {
+      .footer-container {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      }
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }

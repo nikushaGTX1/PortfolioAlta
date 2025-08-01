@@ -1,0 +1,46 @@
+<nav>
+  <div class="nav-content">
+    <a [routerLink]="['/']" class="logo-link">
+      <img src="https://alta.ge/images/logo.svg" alt="logo" class="logo" />
+    </a>
+
+    <!-- Burger for mobile -->
+    <button
+      class="burger"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen"
+    >
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Main links / groups -->
+    <div class="main-group" [class.open]="menuOpen">
+      <!-- Categories Button with Dropdown -->
+      <div class="categories-dropdown">
+        <button class="btn">☰ კატეგორიები</button>
+        <div class="dropdown-content">
+<a [routerLink]="['/phones']">ტელეფონები</a>
+<a [routerLink]="['/laptops']">ლეპტოპები</a>
+          <a href="#">ტელევიზორები</a>
+          <a href="#">საყოფაცხოვრებელი ტექნიკა</a>
+        </div>
+      </div>
+
+      <div class="search-container">
+        <input type="text" class="search" placeholder="რას ეძებ?..." />
+        <i class="fas fa-search search-icon"></i>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn2"><i class="fa-solid fa-cart-shopping"></i></button>
+        <button class="btn2"><i class="fa-solid fa-heart" routerLink="/favorites"></i></button>
+        <button class="btn"><i class="fa-regular fa-user"></i> შესვლა</button>
+        <button class="btn">GE</button>
+      </div>
+    </div>
+  </div>
+</nav>

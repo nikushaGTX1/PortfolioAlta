@@ -1,0 +1,184 @@
+<app-nav></app-nav>
+<div class="banner-carousel">
+  <div class="banner-container" [style.transform]="'translateX(-' + (currentSlide * 100) + '%)'">
+    <div class="banner-slide" *ngFor="let banner of banners; let i = index" [class.active]="i === currentSlide">
+      <img [src]="banner.image" [alt]="banner.alt">
+    </div>
+  </div>
+  
+  <div class="banner-controls">
+    <button class="banner-prev" (click)="prevSlide()">❮</button>
+    
+    <div class="banner-dots">
+      <span *ngFor="let banner of banners; let i = index" 
+            class="dot" 
+            [class.active]="i === currentSlide"
+            (click)="goToSlide(i)"></span>
+    </div>
+    
+    <button class="banner-next" (click)="nextSlide()">❯</button>
+  </div>
+</div>
+
+<div class="banbottom">
+  <img src="https://alta.ge/_next/image?url=https%3A%2F%2Fimgstore.alta.ge%2Fimages%2Fd7ef282f-1fd9-407e-bde8-32c87656ba0bdce8a48a-488e-4075-8b62-e9642af34b20.png&w=640&q=100" alt="">
+  <img src="https://alta.ge/_next/image?url=https%3A%2F%2Fimgstore.alta.ge%2Fimages%2Fa6a7e7d4-a92c-4b05-b6d9-601aec9c2db0be78ffcc-aab0-40e1-bf1f-4d1d8cf8d6b9.png&w=640&q=100" alt="">
+</div>
+
+<div class="bottom">
+  <h1>კატეგორიები</h1>
+  <div class="card-container">
+
+    <div class="card">
+      <div class="card-content">
+        <h3>ტელევიზორები <br> და აუდიო სისტემები</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F950476a3-12f2-43e5-8a11-414da32116ab_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+
+    <div class="card" routerLink="laptops">
+      <div class="card-content">
+        <h3>კომპიუტერული ტექნიკა და აქსესუარები</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2Fec351e6d-b453-4f17-83a4-b679b135e00d_Thumb.png&w=1280&q=100" alt="icon">
+      </div>
+    </div>
+
+        <div class="card" routerLink="phones">
+      <div class="card-content">
+        <h3>მობილური ტელეფონები და აქსესუარები</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2Feb32a29f-3baf-4ef2-b3b4-8c13d4696032_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+
+        <div class="card">
+      <div class="card-content" routerLink="phones">
+        <h3>ფოტო და ვიდეო</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F2c5d189d-02b1-41e5-92ce-f0380f8dbf4e_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+        <div class="card" routerLink="laptops">
+      <div class="card-content">
+        <h3>გეიმინგი</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F91821761-cb04-47b8-98de-f65458e1ca12_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+        <div class="card" routerLink="phones">
+      <div class="card-content">
+        <h3>მსხვილი საყოფაცხოვრებო ტექნიკა</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F87769931-07eb-4d21-bd0b-e9a0d5eb6148_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+        <div class="card" routerLink="laptops">
+      <div class="card-content">
+        <h3>სახლის და ეზოს მოვლა</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2Fdb7e60ec-9490-4656-8dde-d1e87b17d6db_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+        <div class="card" routerLink="phones">
+      <div class="card-content">
+        <h3>თავის მოვლა</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F4443f66e-f81a-4856-ab41-ef5362b26bdd_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+        <div class="card" routerLink="laptops">
+      <div class="card-content">
+        <h3>წვრილი საოჯახო ტექნიკა</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F92093794-47e6-4b00-b5c1-2f0bcf96c557_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+        <div class="card" routerLink="phonesg">
+      <div class="card-content">
+        <h3>ჭკვიანი სახლი</h3>
+        <img src="https://alta.ge/_next/image?url=https%3A%2F%2Falta-static.lemon.do%2FAlta%2F0e172aa5-fbf0-492e-92bc-2960d4907a2e_Thumb.png&w=1920&q=100" alt="icon">
+      </div>
+    </div>
+
+    <!-- Add more cards here as needed -->
+
+  </div>
+
+<h2 class="section-title">მხოლოდ ონლაინ</h2>
+<div class="electronics-carousel">
+  <div class="carousel-track" #electronicsTrack>
+    <a
+      *ngFor="let product of electronics | slice:0:5"
+      class="carousel-card"
+      [routerLink]="['/product', product.id]"
+    >
+      <img [src]="product.image" alt="{{ product.title }}" />
+      <div class="card-info">
+        <h3>{{ product.title }}</h3>
+        <p class="price">{{ product.price }}₾</p>
+        <button class="pbtn" (click)="$event.preventDefault()">ყიდვა</button>
+      </div>
+    </a>
+  </div>
+</div>
+
+
+<div class="appliance-layout">
+  <!-- Large left card -->
+  <div class="large-card">
+    <img src="https://img.freepik.com/free-photo/coffee-machine-making-perfect-cup-coffee_23-2151699669.jpg?semt=ais_hybrid&w=740" alt="Coffee">
+    <div class="overlay-text">
+      <h3>ყავის მოყვარულთათვის</h3>
+      <p>FOR COFFEE LOVERS</p>
+    </div>
+  </div>
+
+  <!-- Right grid of 4 small cards -->
+  <div class="small-cards-grid">
+    <div class="small-card">
+      <img src="https://img.freepik.com/free-photo/fresh-bread-toasted-modern-metallic-toaster-generated-by-ai_188544-26885.jpg?semt=ais_hybrid&w=740" alt="Airfrier">
+      <div class="overlay-text">
+        <h3>აეროფრაიერი</h3>
+        <p>AIRFRIER</p>
+      </div>
+    </div>
+    <div class="small-card">
+      <img src="https://i.ebayimg.com/images/g/sacAAOSwL5hljSMN/s-l400.jpg" alt="Microwave">
+      <div class="overlay-text">
+        <h3>მიკროტალღური</h3>
+        <p>MICROWAVE</p>
+      </div>
+    </div>
+    <div class="small-card">
+      <img src="https://twicpics.tefal.com.my/https://www.tefal.com.my/media/wysiwyg/Small-Tefal_Frutelia_Juice_Extractor_ZE420D65_Lifestyle_1.jpg?twic=v1" alt="Juicer">
+      <div class="overlay-text">
+        <h3>წვენსაწური</h3>
+        <p>JUICER</p>
+      </div>
+    </div>
+    <div class="small-card">
+      <img src="https://imart.ge/images/detailed/107/Untitled-13_gx6i-i4.png" alt="Blender">
+      <div class="overlay-text">
+        <h3>ბლენდერი და ჩოპერი</h3>
+        <p>BLENDER AND CHOPPER</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2 class="h2txt">ალტა გირჩევს</h2>
+<div class="carousel-container">
+  <div class="carousel-track" #recommendedTrack>
+    <div class="carousel-card" *ngFor="let product of laptops">
+      <img [src]="product.thumbnail" alt="{{ product.title }}" />
+      <div class="card-info">
+        <h3>{{ product.title }}</h3>
+        <p class="price">{{ product.price }} $</p>
+        <button class="pbtn" [routerLink]="['/phones', product.id]">ყიდვა</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-nav prev" (click)="scrollRecommended(-1)">❮</button>
+  <button class="carousel-nav next" (click)="scrollRecommended(1)">❯</button>
+</div>
+
+
+
+
+
+
+<app-footer></app-footer>
+

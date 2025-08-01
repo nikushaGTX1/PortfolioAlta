@@ -1,0 +1,138 @@
+.details-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  gap: 5px;
+  font-family: 'Segoe UI', sans-serif;
+  flex-wrap: wrap;
+  margin-top: 5%;
+  height: 800px;
+}
+
+/* Left side */
+.left-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+}
+
+.main-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  object-fit: contain;
+  background: #fff;
+  padding: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.thumbnail-list {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.thumbnail-list img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.thumbnail-list img.active,
+.thumbnail-list img:hover {
+  border-color: #8a4df3;
+}
+
+/* Right side */
+.right-column {
+  width: 40%;
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background-color: #fafafa;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.right-column h2 {
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+.info-table {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.info-table .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #8a4df3;
+  margin: 24px 0;
+}
+
+/* Buttons */
+.button-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.buy-button {
+  background-color: #8a4df3;
+  color: white;
+}
+
+.buy-button:hover {
+  background-color: #6f3acc;
+}
+
+.secondary-button {
+  background-color: #f4f4f4;
+  color: #555;
+}
+
+.secondary-button:hover {
+  background-color: #e2e2e2;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .details-page {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+  }
+
+  .main-image {
+    max-width: 100%;
+  }
+}

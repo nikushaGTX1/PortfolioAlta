@@ -1,0 +1,35 @@
+<app-nav></app-nav>
+
+<h1 class="section-title">ტელევიზორები და აუდიო სისტემები</h1>
+
+<div class="product-page">
+  <!-- Filters section (left column, optional for now) -->
+  <aside class="filters">
+    <!-- You can add price slider and other filters here -->
+    <p>ფილტრი (coming soon)</p>
+  </aside>
+
+  <!-- Products grid -->
+  <div class="products-container">
+    <div *ngFor="let product of phones" class="product-card">
+      <div class="card-icons">
+        <button class="icon-btn"><i class="fa fa-retweet"></i></button>
+        <button class="icon-btn"><i class="fa fa-heart"></i></button>
+      </div>
+      <div class="image-wrapper">
+        <img [src]="product.thumbnail" alt="{{ product.title }}" />
+      </div>
+      <h3 class="title">{{ product.title }}</h3>
+      <div class="prices">
+        <span class="price">{{ product.price }}₾</span>
+        <span *ngIf="product.oldPrice" class="old-price">{{ product.oldPrice }}₾</span>
+      </div>
+      <div class="buy-row">
+        <button class="cart-icon"><i class="fa fa-shopping-cart"></i></button>
+        <button class="buy-btn">ყიდვა</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>

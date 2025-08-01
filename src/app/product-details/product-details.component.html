@@ -1,0 +1,37 @@
+<app-nav></app-nav>
+
+<div class="details-page" *ngIf="product">
+  <div class="left-column">
+    <img [src]="selectedImage || product.image" alt="Main" class="main-image" />
+
+    <div class="thumbnail-list">
+      <img
+        *ngFor="let thumb of product.thumbnails || [product.image]"
+        [src]="thumb"
+        [class.active]="thumb === selectedImage"
+        (click)="selectedImage = thumb"
+        alt="Thumbnail"
+      />
+    </div>
+  </div>
+
+  <div class="right-column">
+    <h2>{{ product.title }}</h2>
+
+    <div class="info-table">
+      <div class="row"><span>მწარმოებელი:</span><span>{{ product.category }}</span></div>
+      <div class="row"><span>მოდელი/PN:</span><span>{{ product.id }}</span></div>
+      <div class="row"><span>ტიპი:</span><span>{{ product.title }}</span></div>
+    </div>
+
+    <div class="price">{{ product.price }}₾</div>
+
+    <div class="button-row">
+      <button class="button buy-button">ყიდვა</button>
+      <button class="button secondary-button">დამატება</button>
+      <button class="button secondary-button">გაზიარება</button>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>
